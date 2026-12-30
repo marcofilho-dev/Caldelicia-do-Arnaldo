@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caldelícia do Arnaldo — Setúbal e Boa Viagem desde 1990</title>
+  <meta name="description" content="Caldinhos tradicionais em Recife desde 1990. Atendimento presencial no trailer em Setúbal, na Praia de Boa Viagem e encomendas por litro em garrafa térmica.">
+  <meta name="theme-color" content="#faf6ee">
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="assets/logo.webp">
+
+  <!-- Prévia do link ao compartilhar no WhatsApp/Instagram/Facebook.
+       IMPORTANTE: quando o site estiver no ar, troque "assets/..." pela URL completa
+       (ex.: https://seudominio.com.br/assets/hero-caldinhos.jpg) para a imagem aparecer. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Caldelícia do Arnaldo">
+  <meta property="og:title" content="Caldelícia do Arnaldo — Caldinhos em Recife desde 1990">
+  <meta property="og:description" content="10 sabores de caldinho no trailer em Setúbal, na Praia de Boa Viagem e por encomenda (litro). Quinta é Dia do Clone: compre 1, leve 2!">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Caldinhos do Caldelícia do Arnaldo com acompanhamentos">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Dados estruturados para o Google (endereço, horários, telefone) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Caldelícia do Arnaldo",
+    "description": "Caldinhos tradicionais em Recife desde 1990.",
+    "servesCuisine": "Brasileira",
+    "priceRange": "R$",
+    "telephone": "+55-81-99596-9730",
+    "image": "assets/og-image.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Major Armando de Souza Melo, 419",
+      "addressLocality": "Recife",
+      "addressRegion": "PE",
+      "postalCode": "51130-040",
+      "addressCountry": "BR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -8.143317, "longitude": -34.9079471 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Friday"], "opens": "16:00", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "15:30" }
+    ],
+    "sameAs": ["https://www.instagram.com/caldeliciadoarnaldo/"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Cabeçalho enxuto -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="brand" aria-label="Caldelícia do Arnaldo — Início">
+        <img src="assets/logo.webp" alt="" class="brand__logo" width="46" height="46">
+        <div class="brand__text">
+          <span class="brand__name">Caldelícia do Arnaldo</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#cardapio" class="nav__link">Cardápio</a>
+        <a href="https://www.instagram.com/caldeliciadoarnaldo/" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--insta">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="#contato" class="nav__link">Horários e Contato</a>
+      </nav>
+
+      <a href="#encomenda" class="btn btn--primary btn--sm header__cta">Monte sua encomenda</a>
+
+      <!-- Instagram no topo (apenas celular/tablet) -->
+      <a href="https://www.instagram.com/caldeliciadoarnaldo/" target="_blank" rel="noopener noreferrer" class="header__insta" aria-label="Instagram @caldeliciadoarnaldo">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <span class="header__insta-label">Instagram</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO DIRETO AO PONTO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="eyebrow hero-anim" style="--d: 0ms">
+            <span class="eyebrow__star" aria-hidden="true">★</span>
+            <span>Desde 1990 · 4,9 ★ no Google</span>
+          </div>
+
+          <h1 class="hero__title hero-anim" style="--d: 80ms">
+            O caldinho clássico de <em>Setúbal</em> e <em>Boa Viagem</em>.
+          </h1>
+
+          <p class="hero__subtitle hero-anim" style="--d: 150ms">
+            Feito por <strong>Arnaldo e Jane</strong> há mais de 35 anos. Venha tomar no <strong>trailer em Setúbal</strong>, peça na <strong>areia de Boa Viagem</strong> ou faça sua encomenda no nosso <strong>WhatsApp</strong>.
+          </p>
+
+          <!-- Os 3 botões principais solicitados -->
+          <div class="hero__cta-group hero-anim" style="--d: 220ms">
+            <a href="#encomenda" class="btn btn--primary btn--sheen">Monte sua encomenda</a>
+            <a href="#cardapio" class="btn btn--dark">Ver o cardápio</a>
+            <a href="#fale-conosco" class="btn btn--outline">Entrar em contato</a>
+          </div>
+
+          <!-- Destaque do Dia do Clone -->
+          <a href="#dia-do-clone" class="clone-strip hero-anim" style="--d: 300ms">
+            <span class="clone-strip__badge">2 POR 1</span>
+            <span class="clone-strip__body">
+              <span class="clone-strip__title">
+                <strong>Quinta é Dia do Clone</strong>
+                <span class="clone-strip__time">· 16h às 21h</span>
+              </span>
+              <span class="clone-strip__desc">Compre 1 caldinho, ganhe outro. Vale para todos os tamanhos.</span>
+            </span>
+            <span class="clone-strip__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="hero__media hero-anim" style="--d: 180ms">
+          <div class="hero-photo">
+            <img
+              src="assets/hero-caldinhos.jpg"
+              alt="Caldinhos servidos no copo americano com ovo, charque, milho, azeitona e torresmo"
+              width="1344"
+              height="756"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CARDÁPIO OBJETIVO (CONSULTA RÁPIDA, MOBILE-FIRST) -->
+    <section class="section section--tinted" id="cardapio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Cardápio Oficial</span>
+            <h2 class="section-title">Sabores, tamanhos e valores</h2>
+          </div>
+        </div>
+
+        <div class="menu-layout">
+          <!-- Bloco Caldinhos -->
+          <div class="card card--menu">
+            <div class="card__head">
+              <h3>Caldinhos - 10 Sabores</h3>
+              <span class="badge">Trailer · Praia · Encomendas</span>
+            </div>
+
+            <div class="flavors-grid" aria-label="Sabores de caldinhos">
+              <span>Feijão Preto</span>
+              <span>Peixe</span>
+              <span>Feijão Mulato</span>
+              <span>Maxixe</span>
+              <span>Caldo Costela</span>
+              <span>Sururu</span>
+              <span>Caldo Verde</span>
+              <span>Camarão</span>
+              <span>Caldo Macaxeira</span>
+              <span class="flavor-special">Bobó de Camarão ★</span>
+            </div>
+
+            <div class="toppings-line">
+              <strong>Acompanhamentos:</strong> Ovo · Charque · Milho · Azeitona · Torresmo
+            </div>
+
+            <!-- Tabela unificada e limpa de valores (ótimo no mobile e desktop) -->
+            <div class="menu-table-wrap">
+              <table class="menu-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Tamanho</th>
+                    <th scope="col" class="num">Tradicionais</th>
+                    <th scope="col" class="num num--special">Bobó ★</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Copinho 150ml</strong></td>
+                    <td class="num">R$ 10,00</td>
+                    <td class="num num--special">R$ 11,00</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pote 250ml</strong></td>
+                    <td class="num">R$ 18,00</td>
+                    <td class="num num--special">R$ 21,00</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pote 380ml</strong></td>
+                    <td class="num">R$ 26,00</td>
+                    <td class="num num--special">R$ 30,00</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pote 500ml</strong></td>
+                    <td class="num">R$ 35,00</td>
+                    <td class="num num--special">R$ 37,00</td>
+                  </tr>
+                  <tr class="row-liter">
+                    <td>
+                      <strong>1 Litro</strong>
+                    
+                    </td>
+                    <td class="num">R$ 70,00</td>
+                    <td class="num num--special">R$ 75,00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Bloco Bebidas (somente presencial no Trailer) -->
+          <div class="card card--drinks">
+            <div class="card__head">
+              <h3>Bebidas &amp; Cervejas</h3>
+              <span class="badge badge--muted">Consumo no Trailer</span>
+            </div>
+
+            <dl class="price-list">
+              <div><dt>Água</dt><dd>R$ 3,00</dd></div>
+              <div><dt>Água c/ gás</dt><dd>R$ 4,00</dd></div>
+              <div><dt>Água de Coco</dt><dd>R$ 6,00</dd></div>
+              <div><dt>Refrigerantes</dt><dd>R$ 6,00</dd></div>
+              <div><dt>H2O</dt><dd>R$ 6,00</dd></div>
+              <div><dt>Doses Diversas</dt><dd>R$ 7,00</dd></div>
+            </dl>
+
+            <h4 class="drinks-sub">Cervejas</h4>
+            <dl class="price-list">
+              <div><dt>Budweiser</dt><dd>R$ 9,00</dd></div>
+              <div><dt>Stella</dt><dd>R$ 9,00</dd></div>
+              <div><dt>Heineken</dt><dd>R$ 11,00</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTAQUE: QUINTA DO CLONE -->
+    <section class="promo" id="dia-do-clone" aria-labelledby="promo-title">
+      <div class="container promo__grid">
+        <div class="promo__media">
+          <img src="assets/trailer-espaco.jpg" alt="Tendas vermelhas e cadeiras montadas na calçada ao lado do trailer em Setúbal" width="573" height="1020" loading="lazy" decoding="async">
+        </div>
+        <div class="promo__content">
+          <span class="promo__badge">Toda quinta-feira · 16h às 21h</span>
+          <h2 class="promo__title" id="promo-title"><em>Dia do Clone</em> em Setúbal</h2>
+          <p class="promo__text">Chame os amigos e venha para o trailer: pediu 1 caldinho, o segundo é por nossa conta. <strong>válido para todos os tamanhos!</strong></p>
+          <div class="promo__actions">
+            <a href="https://www.google.com/maps/place/Caldel%C3%ADcia+do+Arnaldo/@-8.143317,-34.9079471,17z/data=!3m1!4b1!4m6!3m5!1s0x7ab1f9007aa84d7:0xe20207ff593b750d!8m2!3d-8.143317!4d-34.9079471!16s%2Fg%2F11s38scdrq" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Como chegar no trailer</a>
+            <a href="#contato" class="btn btn--ghost-light">Ver horários</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MONTADOR DE ENCOMENDA -->
+    <section class="section" id="encomenda">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Encomendas</span>
+            <h2 class="section-title">Monte seu pedido</h2>
+          </div>
+        </div>
+
+        <!-- 3 regras diretas + foto -->
+        <div class="order-intro">
+        <div class="order-intro__media">
+          <img src="assets/encomenda-termica.jpg" alt="Garrafas térmicas com caldinho e potinhos de acompanhamentos na mesa" width="1152" height="864" loading="lazy" decoding="async">
+        </div>
+        <div class="rules-bar">
+          <div class="rule-item">
+            <strong>Antecedência</strong>
+            <span>Solicite com 2 a 3 dias de antecedência</span>
+          </div>
+          <div class="rule-item">
+            <strong>Somente na garrafa térmica</strong>
+            <span>Encomendas vão na garrafa térmica (devolver após o uso)</span>
+          </div>
+          <div class="rule-item">
+            <strong>Retirada ou entrega</strong>
+            <span>Retire no trailer, envie Uber Flash (por sua conta) ou consulte entrega (disponível em alguns casos)</span>
+          </div>
+        </div>
+        </div>
+
+        <div class="builder-grid">
+          <!-- Seleção de litros e dados -->
+          <div class="card">
+            <h3 class="builder-step">1. Escolha os sabores</h3>
+            <div class="liters-grid" id="liters-grid"></div>
+
+            <div class="builder-divider"></div>
+
+            <div class="builder-step-row">
+              <h3 class="builder-step">2. Acompanhamentos</h3>
+              <button type="button" class="link-btn" id="toggle-toppings-btn">Desmarcar todos</button>
+            </div>
+            <div class="toppings-selector">
+              <label class="check-pill"><input type="checkbox" name="topping" value="Ovo" checked><span>Ovo</span></label>
+              <label class="check-pill"><input type="checkbox" name="topping" value="Charque" checked><span>Charque</span></label>
+              <label class="check-pill"><input type="checkbox" name="topping" value="Milho" checked><span>Milho</span></label>
+              <label class="check-pill"><input type="checkbox" name="topping" value="Azeitona" checked><span>Azeitona</span></label>
+              <label class="check-pill"><input type="checkbox" name="topping" value="Torresmo" checked><span>Torresmo</span></label>
+            </div>
+            <p class="toppings-note">Os acompanhamentos já vão separados.</p>
+
+            <div class="builder-divider"></div>
+
+            <h3 class="builder-step">3. Dados da encomenda</h3>
+            <div class="form-grid">
+              <div class="field">
+                <label for="customer-name">Seu nome <span class="req">*</span></label>
+                <input type="text" id="customer-name" class="input" placeholder="Ex.: Mariana Souza" autocomplete="name" required>
+              </div>
+
+              <div class="field">
+                <label for="pickup-method">Retirada ou entrega</label>
+                <select id="pickup-method" class="input">
+                  <option value="Retirada no Trailer (Setúbal)">Retirar no Trailer (Setúbal)</option>
+                  <option value="Uber Flash (por conta do cliente)">Enviar Uber Flash (por minha conta)</option>
+                  <option value="Consultar entrega (sujeito à disponibilidade)">Consultar entrega (em alguns casos)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="order-date">Data desejada <span class="req">*</span></label>
+                <div class="date-input-wrap">
+                  <input type="text" id="order-date" class="input" inputmode="numeric" maxlength="10" placeholder="DD/MM/AAAA" autocomplete="off" required>
+                  <button type="button" class="date-picker-btn" id="open-date-picker-btn" aria-label="Abrir calendário">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  </button>
+                  <input type="date" id="order-date-native" class="date-native-proxy" tabindex="-1" aria-hidden="true">
+                </div>
+                <span class="field-hint" id="weekday-hint" aria-live="polite"></span>
+              </div>
+
+              <div class="field field--span-2">
+                <div class="field-label-row">
+                  <span class="field-label">Horário <span class="req">*</span></span>
+                  <span class="field-hint field-hint--inline" id="hours-hint"></span>
+                </div>
+                <input type="hidden" id="order-time" value="">
+                <div class="time-slots" id="time-slots" role="group" aria-label="Escolha o horário"></div>
+              </div>
+
+              <div class="field field--span-2">
+                <span class="field-label">Embalagem</span>
+                <div class="static-field">
+                  <strong>Garrafa térmica</strong>
+                  <span>devolver após o uso</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="order-notes">Observação (opcional)</label>
+              <input type="text" id="order-notes" class="input" placeholder="Ex.: Alguma preferência ou recado?">
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+          </div>
+
+          <!-- Resumo + Botões WhatsApp (Arnaldo ou Jane) -->
+          <aside class="card summary-card" aria-label="Resumo da encomenda">
+            <div class="summary-head">
+              <div>
+                <h3>Resumo encomenda</h3>
+                <span class="summary-liters" id="summary-liters" aria-live="polite">0 litros selecionados</span>
+              </div>
+              <strong class="summary-total" id="summary-total">R$ 0,00</strong>
+            </div>
+
+            <div class="wa-preview" id="wa-preview"></div>
+
+            <div class="send-stack">
+              <button type="button" class="btn btn--wa btn--block btn--wa-send" data-wa-target="arnaldo">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.7L.55 23.63l6.05-1.59a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06z"/></svg>
+                <span class="btn__stack">
+                  <span class="btn__name">Enviar para Arnaldo</span>
+                  <span class="btn__phone">(81) 99596-9730</span>
+                </span>
+              </button>
+              <button type="button" class="btn btn--wa-dark btn--block btn--wa-send" data-wa-target="jane">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.7L.55 23.63l6.05-1.59a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06z"/></svg>
+                <span class="btn__stack">
+                  <span class="btn__name">Enviar para Jane</span>
+                  <span class="btn__phone">(81) 98828-4876</span>
+                </span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ONDE ESTAMOS, HORÁRIOS, AVALIAÇÕES E CONTATO (SEM MAPA, SUPER OBJETIVO) -->
+    <section class="section section--tinted" id="contato">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Atendimento &amp; Contato</span>
+            <h2 class="section-title">Onde nos encontrar</h2>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <!-- Trailer Setúbal -->
+          <div class="card">
+            <span class="badge">Ponto Fixo · Trailer</span>
+            <h3 class="info-title">Setúbal — Recife</h3>
+            <p class="info-text">
+              Rua Major Armando de Souza Melo, 419<br>
+              Setúbal, Recife - PE · CEP 51130-040
+            </p>
+            <dl class="hours-compact">
+              <div class="is-clone"><dt>Quinta (Dia do Clone)</dt><dd>16h às 21h</dd></div>
+              <div><dt>Sexta-feira</dt><dd>16h às 21h</dd></div>
+              <div><dt>Sábado e Domingo</dt><dd>10h às 15h30</dd></div>
+            </dl>
+            <div class="beach-thumb beach-thumb--trailer">
+              <img src="assets/trailer-balcao.jpg" alt="Balcão do trailer com a placa de sabores" width="765" height="1020" loading="lazy" decoding="async">
+            </div>
+            <div class="info-links">
+              <a
+                href="https://www.google.com/maps/place/Caldel%C3%ADcia+do+Arnaldo/@-8.143317,-34.9079471,17z/data=!3m1!4b1!4m6!3m5!1s0x7ab1f9007aa84d7:0xe20207ff593b750d!8m2!3d-8.143317!4d-34.9079471!16s%2Fg%2F11s38scdrq"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-btn"
+              >
+                Abrir no Google Maps →
+              </a>
+              <button type="button" class="link-btn link-btn--muted" id="copy-address-btn">Copiar endereço</button>
+            </div>
+          </div>
+
+          <!-- Praia de Boa Viagem -->
+          <div class="card">
+            <span class="badge badge--olive">Fins de Semana na Areia</span>
+            <h3 class="info-title">Praia de Boa Viagem</h3>
+            <p class="info-text">
+              Atendimento na faixa de areia do <strong>Hotel Atlante Plaza</strong> até o <strong>Quiosque 57</strong>.
+            </p>
+            <dl class="hours-compact">
+              <div><dt>Sábado e Domingo</dt><dd>9h30 às 15h30</dd></div>
+            </dl>
+            <p class="info-note">A equipe chega na areia entre 9h30 e 10h e vende até 15h30.</p>
+            <div class="beach-thumb">
+              <img src="assets/caldinho-praia.jpg" alt="Caldinho na Praia de Boa Viagem" width="1152" height="864" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <!-- Contato direto + Prova social -->
+          <div class="card card--dark" id="fale-conosco">
+            <span class="badge badge--gold">Fale Conosco</span>
+            <h3 class="info-title">WhatsApp &amp; Instagram</h3>
+            <p class="info-text info-text--light">
+              Acompanhe nosso dia a dia no Instagram ou fale direto pelo WhatsApp:
+            </p>
+
+            <div class="contact-buttons">
+              <a href="https://www.instagram.com/caldeliciadoarnaldo/" target="_blank" rel="noopener noreferrer" class="btn btn--insta btn--block btn--sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                <span>Siga @caldeliciadoarnaldo</span>
+              </a>
+              <a href="https://wa.me/5581995969730?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Caldel%C3%ADcia%20do%20Arnaldo%20%F0%9F%98%8A" target="_blank" rel="noopener noreferrer" class="btn btn--wa btn--block btn--sm">
+                <span>WhatsApp Arnaldo · <span class="btn__phone">(81) 99596-9730</span></span>
+              </a>
+              <a href="https://wa.me/5581988284876?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Caldel%C3%ADcia%20do%20Arnaldo%20%F0%9F%98%8A" target="_blank" rel="noopener noreferrer" class="btn btn--wa-dark btn--block btn--sm">
+                <span>WhatsApp Jane · <span class="btn__phone">(81) 98828-4876</span></span>
+              </a>
+            </div>
+
+            <div class="mini-reviews">
+              <div class="mini-reviews__score">
+                <span class="stars" aria-label="4,9 de 5 estrelas no Google">★★★★★</span>
+                <strong>4,9 no Google</strong>
+              </div>
+              <p>“Melhor Caldinho de Setúbal!” — Leticia&nbsp;R.</p>
+              <p>“O melhor caldinho de Recife 👏🏽” — Anderson&nbsp;R.</p>
+              <a href="https://www.google.com/maps/place/Caldel%C3%ADcia+do+Arnaldo/@-8.143317,-34.9079471,17z/data=!3m1!4b1!4m6!3m5!1s0x7ab1f9007aa84d7:0xe20207ff593b750d!8m2!3d-8.143317!4d-34.9079471!16s%2Fg%2F11s38scdrq" target="_blank" rel="noopener noreferrer" class="mini-reviews__link">Ver todas as avaliações no Google →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.webp" alt="" width="40" height="40" loading="lazy">
+        <span><strong>Caldelícia do Arnaldo</strong><br>Tradição em Recife desde 1990</span>
+      </div>
+      <div class="footer__links">
+        <a href="https://wa.me/5581995969730" target="_blank" rel="noopener noreferrer">WhatsApp Arnaldo</a>
+        <a href="https://wa.me/5581988284876" target="_blank" rel="noopener noreferrer">WhatsApp Jane</a>
+        <a href="https://www.instagram.com/caldeliciadoarnaldo/" target="_blank" rel="noopener noreferrer">@caldeliciadoarnaldo</a>
+      </div>
+      <span class="footer__copy">© <span id="footer-year">2026</span> · Rua Major Armando de Souza Melo, 419 · Setúbal, Recife - PE</span>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante Voltar ao Topo -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Voltar ao topo da página">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
