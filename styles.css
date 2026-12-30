@@ -43,16 +43,20 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 16px);
   overflow-x: clip;
+  overscroll-behavior-x: none;
 }
 
 body {
   margin: 0;
+  padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
   font-family: var(--font-sans);
   color: var(--ink);
   background: var(--bg);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
+  overscroll-behavior-x: none;
+  touch-action: manipulation;
 }
 
 img {
@@ -87,19 +91,20 @@ select {
    Header
    ========================================================================== */
 .header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 50;
-  background: rgba(250, 246, 238, 0.94);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  padding-top: env(safe-area-inset-top, 0px);
+  background: #faf6ee;
   border-bottom: 1px solid var(--border);
   transition: box-shadow 0.25s ease, background-color 0.25s ease;
 }
 
 .header.is-scrolled {
   box-shadow: 0 8px 24px rgba(23, 20, 17, 0.08);
-  background: rgba(250, 246, 238, 0.98);
+  background: #faf6ee;
 }
 
 .header__inner {
@@ -1702,6 +1707,10 @@ select {
     min-height: 58px;
   }
 
+  body {
+    padding-top: calc(58px + env(safe-area-inset-top, 0px));
+  }
+
   .brand__logo {
     width: 52px;
     height: 52px;
@@ -1950,12 +1959,17 @@ select {
   }
 
   .input {
-    font-size: 0.85rem;
+    /* 16px evita o zoom automático do Safari no iPhone ao tocar no campo */
+    font-size: 16px;
     line-height: 1.2;
     height: 36px;
-    padding: 6px 10px;
+    padding: 4px 10px;
     border-radius: 8px;
     border-width: 1px;
+  }
+
+  .input::placeholder {
+    font-size: 14px;
   }
 
   .date-input-wrap .input {
