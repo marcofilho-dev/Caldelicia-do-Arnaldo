@@ -3,6 +3,7 @@
    ========================================================================== */
 
 :root {
+  color-scheme: light only;
   --bg: #faf6ee;
   --bg-soft: #f2eadc;
   --surface: #ffffff;
@@ -38,6 +39,7 @@
 }
 
 html {
+  color-scheme: light only;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 16px);
   overflow-x: clip;
